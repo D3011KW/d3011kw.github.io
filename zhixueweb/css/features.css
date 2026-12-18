@@ -1,0 +1,122 @@
+/* =============================================================
+   知学刷题平台官网 · 核心功能页样式
+   配套页面：features.html（负责人：组员 A）
+   ============================================================= */
+
+/* 四种练习模式卡片 */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.feature-card {
+  padding: 18px 20px;
+}
+
+.feature-card h3 {
+  margin-bottom: 4px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.feature-card p {
+  color: #6b6e76;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* 默认隐藏的补充说明，点击按钮后加上 open 类显示 */
+.detail {
+  display: none;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #d9d5cb;
+  color: #4b5163;
+  font-size: 13.5px;
+  line-height: 1.8;
+}
+
+.detail.open {
+  display: block;
+}
+
+.more-btn {
+  margin-top: 10px;
+  color: #2448b8;
+  font-size: 13px;
+}
+
+.more-btn:hover {
+  text-decoration: underline;
+}
+
+/* 题型名称 */
+.type-name {
+  flex-shrink: 0;
+  width: 44px;
+  padding-top: 2px;
+  color: #2448b8;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.score-notice {
+  margin-top: 12px;
+}
+
+/* 两列卡片 */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.two-col h3,
+.answer-card h3 {
+  margin-bottom: 6px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.two-col p,
+.answer-card p {
+  color: #6b6e76;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.answer-card {
+  margin-top: 14px;
+}
+
+/* 本地存储列表 */
+.check-list li {
+  position: relative;
+  padding: 6px 0 6px 18px;
+  color: #4b5163;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.check-list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 15px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #2448b8;
+}
+
+/* 响应式 */
+@media (max-width: 760px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+}

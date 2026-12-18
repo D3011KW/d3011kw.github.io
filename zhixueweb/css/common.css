@@ -1,0 +1,408 @@
+/* =============================================================
+   知学刷题平台官网 · 公共样式
+   所有页面共用：css/common.css
+   风格参考刷题平台：暖白背景、白色卡片、蓝色主色、宋体标题
+   ============================================================= */
+
+/* ---------- 基础重置 ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #1f2330;
+  background: #f6f5f1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.serif {
+  font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- 顶部导航 ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #f6f5f1;
+  border-bottom: 1px solid #e4e1da;
+}
+
+.header-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 60px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #2448b8;
+  color: #fff;
+  font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.brand-name {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.nav .nav-link {
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #6b6e76;
+  font-size: 14px;
+}
+
+.nav .nav-link:hover {
+  color: #1f2330;
+  background: #ecebe5;
+}
+
+.nav .nav-link.active {
+  color: #2448b8;
+  font-weight: 600;
+}
+
+.nav .start-btn {
+  margin-left: 8px;
+  padding: 7px 15px;
+  border-radius: 8px;
+  background: #2448b8;
+  color: #fff;
+  font-size: 14px;
+}
+
+.nav .start-btn:hover {
+  background: #1c3a9c;
+}
+
+.menu-btn {
+  display: none;
+  margin-left: auto;
+  padding: 5px 12px;
+  border: 1px solid #e4e1da;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+}
+
+/* ---------- 按钮 ---------- */
+.btn {
+  display: inline-block;
+  padding: 9px 20px;
+  border: 1px solid #dcd8ce;
+  border-radius: 8px;
+  background: #fff;
+  color: #1f2330;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn:hover {
+  border-color: #b8b4a8;
+}
+
+.btn.primary {
+  background: #2448b8;
+  border-color: #2448b8;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: #1c3a9c;
+  border-color: #1c3a9c;
+}
+
+/* ---------- 标签 ---------- */
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #f0efea;
+  color: #6b6e76;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.tag.blue {
+  background: #edf1fc;
+  color: #2448b8;
+}
+
+/* ---------- 卡片 ---------- */
+.card {
+  background: #fff;
+  border: 1px solid #e4e1da;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+/* 带分隔线的列表卡片 */
+.row-card {
+  padding: 4px 22px;
+}
+
+.row-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e4e1da;
+}
+
+.row-item:last-child {
+  border-bottom: 0;
+}
+
+.row-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.row-item h3 {
+  margin-bottom: 2px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.row-item p {
+  color: #6b6e76;
+  font-size: 13.5px;
+  line-height: 1.8;
+}
+
+.row-link {
+  flex-shrink: 0;
+  padding-top: 2px;
+  color: #2448b8;
+  font-size: 13px;
+}
+
+.row-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- 区块标题 ---------- */
+.section-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 30px 0 12px;
+}
+
+.section-title h2 {
+  font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.section-title span {
+  font-size: 13px;
+  color: #6b6e76;
+}
+
+/* 浅色提示条 */
+.notice {
+  padding: 11px 14px;
+  border-radius: 8px;
+  background: #eeeff4;
+  color: #6b6e76;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* ---------- 子页面顶部 ---------- */
+.page-head {
+  padding: 26px 0 2px;
+}
+
+.crumb {
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #6b6e76;
+}
+
+.crumb a {
+  color: #2448b8;
+}
+
+.crumb a:hover {
+  text-decoration: underline;
+}
+
+.page-head h1 {
+  margin-bottom: 8px;
+  font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.page-head .intro {
+  max-width: 620px;
+  color: #6b6e76;
+  font-size: 14.5px;
+  line-height: 1.85;
+}
+
+/* ---------- 底部操作区 ---------- */
+.cta-card {
+  margin-top: 30px;
+  padding: 28px 22px;
+  text-align: center;
+}
+
+.cta-card h2 {
+  margin-bottom: 6px;
+  font-size: 20px;
+}
+
+.cta-card p {
+  margin-bottom: 16px;
+  color: #6b6e76;
+  font-size: 14px;
+}
+
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* ---------- 页脚 ---------- */
+.site-footer {
+  margin-top: 44px;
+  padding: 20px 0 26px;
+  border-top: 1px solid #e4e1da;
+  color: #6b6e76;
+  font-size: 13px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+}
+
+/* ---------- 回到顶部 ---------- */
+.back-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  display: none;
+  padding: 7px 12px;
+  border: 1px solid #e4e1da;
+  border-radius: 8px;
+  background: #fff;
+  color: #2448b8;
+  font-size: 13px;
+}
+
+.back-top:hover {
+  border-color: #2448b8;
+}
+
+.back-top.show {
+  display: block;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 760px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: -20px;
+    right: -20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 20px 16px;
+    background: #fff;
+    border-bottom: 1px solid #e4e1da;
+  }
+
+  .nav.show {
+    display: flex;
+  }
+
+  .nav .nav-link {
+    padding: 11px 8px;
+  }
+
+  .nav .start-btn {
+    margin: 8px 0 0;
+    text-align: center;
+  }
+
+  .page-head h1 {
+    font-size: 23px;
+  }
+
+  .back-top {
+    right: 14px;
+    bottom: 14px;
+  }
+}
